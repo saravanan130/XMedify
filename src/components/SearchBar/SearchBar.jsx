@@ -34,6 +34,7 @@ export default function SearchBar({ list, filterList }) {
         />
         <Button
           type="submit"
+          id="searchBtn" 
           variant="contained"
           size="large"
           startIcon={<SearchIcon />}
@@ -46,3 +47,4 @@ export default function SearchBar({ list, filterList }) {
     </form>
   );
 }
+
